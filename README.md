@@ -1,3 +1,5 @@
+![BATU ICPC badge](2-image-0040f552.jpg)
+
 New chapter unlocked 🚀
 
 I've officially joined the BATU ICPC Community as a member of the Training & Programming Contests Committee for Season 2027.
